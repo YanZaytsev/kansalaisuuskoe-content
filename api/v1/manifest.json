@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 2,
+ "version": 3,
  "file": "content.json",
- "sha256": "4b97e44936467a9f0cd83e52f2dfc34fa8419e5988eae026b24b0aa33967bb9c",
- "bytes": 1062026,
+ "sha256": "ce99f27edfde5ee9b4f902fe6099cf65f7f9a89b5e53c00f5e69cde212a50615",
+ "bytes": 1817569,
  "minBuild": 1
 }
